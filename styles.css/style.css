@@ -1,0 +1,298 @@
+html {
+    box-sizing: border-box;
+}
+*,
+*::before,
+*::after{
+    box-sizing: inherit;
+}
+body{
+    min-width: 1920px;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 22px;
+font-weight: 400;
+color: #3c1505;
+}
+.header {
+   min-height: 100px; 
+   background-color: #f4e4d7;
+
+}
+.section__wrapper{
+    display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+.header-menu {
+    min-height: 100px;
+    position:fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    background-color: #F9F6F1;
+}
+.container {
+    position: relative;
+max-width: 1600px;
+margin: 0 auto;
+display: flex; 
+}
+.mainmenu__list{
+    display: flex;
+    padding: 0px;
+    justify-content: space-between;
+    width: 450px;
+    max-width: 1500px;
+    position: relative;
+margin: 0 auto;
+text-align: center;
+vertical-align: middle;
+font-family: sans-serif;
+margin-top: 20px;
+}
+.menu__link{
+    text-decoration: none;
+}
+a{
+    text-align: center;
+    color: #4d0606;
+}
+.loco{
+    max-width: 2000px;
+   
+}
+main{
+    min-height: 500px;
+    background-color: #f4e4d7;
+}
+.beach{
+    padding-top: 0%;
+    width: 50%;
+    margin: auto;
+    margin-left: 500px;
+   
+}
+.section .banner {
+    margin: 90px;
+}
+.slider__item{
+    display: flex;
+    padding-top: 166px;
+    justify-content: space-between;
+    min-height: 300px;
+    background: url('../img/running_shoes_PNG5823.png') no-repeat right center;
+}
+.slider__text{
+    font-size: 26px;
+    margin-left: 100px;
+
+}
+.slider__big-text{
+    font-family: "roboto", "Arial", sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-left: 500px;
+}
+
+.button {
+    margin-top: 100px;
+    margin-right: 50px;
+    margin-left: 500px;
+display: block;
+width: 240px;
+padding: 22px 0;
+text-align: center;
+background-color: #501208;
+text-transform: uppercase;
+font-size: 16px;
+color: #fff;
+}
+.works{
+    height:30px;
+    background-color: #4c0505;
+    color: #ffffff;
+    text-align: center;
+    padding-bottom: 80px;
+    padding-top: 20px;
+    padding-left: 860px;
+
+}
+.works__h2{
+    margin-bottom: 16px;
+    letter-spacing: 2,5%;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.works__h2 span{
+    font-weight: normal;
+}
+.works__text{
+    font-size: 16px;
+    font-family: 'montserratlight';
+
+}
+.new__btn{
+    display: block;
+    width: 220px;
+    height: 55px;
+    background-color: #501208;
+    border: none;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin: 100px auto 0;
+}
+.card
+{
+text-align: center;
+padding: 25px;
+border: #d7b399 dashed 1px;
+position: relative;
+margin-top: 150px;
+margin-left: 30px;
+}
+footer {
+    background-color: #f4e4d7;
+    padding: 30px;
+    text-align: center;
+}
+footer h2 {
+    color: black;
+    margin-bottom: 20px;
+}
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+label {
+    font-weight: bold;
+    margin-top: 15px;
+    display: block;
+}
+input[type="text"], input[type="email"], textarea {
+    width: 80%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #5d100f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #490f07;
+}
+footer .button{
+    margin-top: 2vw;;
+}
+#portfolio {
+    color: #4a0707;
+}
+
+#portfolio label {
+    display: inline-block;
+    padding: 2vw;
+    font-size: 120%;
+    cursor: pointer;
+}
+
+#portfolio label:hover {
+    color: #337AB7;
+}
+
+#portfolio .portfolio_work {
+    display: none;
+}
+
+#portfolio input:checked+article {
+    display: block;
+}
+
+#portfolio section {
+    display: grid;
+    grid-template-columns: 25vw 1fr;
+    align-items: center;
+}
+
+#portfolio section img {
+    width: 100%;
+}
+
+#portfolio h2 {
+    text-align: center;
+    margin-bottom: 2vw;
+}
+
+#portfolio .work_1 {
+    grid-template-columns: 1fr;
+}
+
+#portfolio .portfolio_index section{
+    display: block;
+}
+
+#portfolio .portfolio_index {
+    grid-template-columns: repeat(auto-fit,minmax(20vw,1fr));
+}
+
+#portfolio section .work {
+    position: relative;
+    overflow: hidden;
+}
+
+#portfolio div{
+    margin-bottom: 0;
+}
+
+#portfolio section .work .button_free {
+    position: absolute;
+    bottom: -23%;
+    left: 0;
+    padding: 10% 0;
+    width: 100%;
+    background: rgba(75, 5, 5, 0.8);
+    text-align: center;
+    transition: all 1s ease-in-out;
+}
+
+#portfolio section .work:hover .button_free {
+    bottom: 0;
+    transition: all 1s ease-in-out;
+}
+
+#portfolio section .description {
+    padding: 0 2vw;
+    display: block;
+}
+
+#portfolio section .description a {
+    margin: 4vw 2vw 0;
+}
+
+#portfolio section .description span {
+    font-weight: 600;
+}
+
+#portfolio .more {
+    text-align: center;
+}
+
+#portfolio .more a {
+    margin: 2vw 0;
+}
